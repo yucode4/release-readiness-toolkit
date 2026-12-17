@@ -1,0 +1,15 @@
+{
+  "name": "release-readiness-toolkit",
+  "version": "1.0.0",
+  "description": "A project for practicing GitHub Actions test matrices",
+  "main": "src/task-service.js",
+  "scripts": {
+    "test": "node --test",
+    "test:tasks": "node --test tests/task-service.test.js",
+    "test:invoice": "node --test tests/invoice.test.js",
+    "test:dates": "node --test tests/date-validator.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
