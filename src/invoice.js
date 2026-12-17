@@ -1,5 +1,5 @@
 function calculateTax(subtotalCents, taxRate) {
-    return Math.floor(subtotalCents * taxRate);
+    return Math.round(subtotalCents * taxRate);
 }
 
 function calculateTotal(subtotalCents, taxRate) {
