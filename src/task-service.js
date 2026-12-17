@@ -1,5 +1,5 @@
 function sortTasks(tasks) {
-    return tasks.toSorted((a, b) => {
+    return [...tasks].sort((a, b) => {
         return a.priority - b.priority;
     });
 }
